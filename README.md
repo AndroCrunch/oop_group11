@@ -1,4 +1,4 @@
-# 🤖 RoboRally - Group 11  
+# 🤖 RoboRally - Online Multiplayer Game
 *A Java Desktop Implementation of the RoboRally Board Game with BDD and MVC*
 
 ## 🚀 Overview
